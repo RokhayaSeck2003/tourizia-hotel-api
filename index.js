@@ -7571,6 +7571,8 @@ discountPercent: String(data.promo?.discountPercent || 0)
 // ============================================================
 
 async function createHotelPaytechPayment(req, res, targetPayment) {
+      let transactionPromise = null;
+    
 
   try {
 
@@ -7596,7 +7598,6 @@ const data = req.body;
 const transactionId =
     generateHotelTransactionId();
 
-let transactionPromise = null;
 
 // ========================================================
 // 👥 TOTAL VOYAGEURS
