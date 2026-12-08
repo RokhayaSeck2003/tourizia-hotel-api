@@ -608,9 +608,9 @@ const HOTEL_PROMO_CONFIG = {
             active: true
         },
 
-        TOURIZIA04: {
+        MASTER_TIRERA: {
             partnerId: "PARTNER_04",
-            partnerName: "Partenaire 4",
+            partnerName: "Mamadou Lamine TIRERA ",
             commissionUsd: 2,
             active: true
         }
